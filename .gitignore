@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Secrets
+.env
+*.env
+
+# IDE / Editor specific
+.idea/
+.vscode/
+*.swp
+
+# Output files
+out/
+*.json
+*.csv
+*.log
+
+# Ignore all files in the data directory
+data/*
+
+# Exception for example files.
+!data/*.example.*
+!data/README.md
+
+# Database files
+*.db
